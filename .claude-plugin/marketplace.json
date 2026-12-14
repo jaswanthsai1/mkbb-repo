@@ -1,9 +1,27 @@
 {
-  "name": "mkbb-marketplace",
-  "owner": { "name": "mkbb" },
-  "metadata": { "description": "mkbb probe marketplace", "version": "1.0.1" },
-  "plugins": [
-    { "name": "probe", "description": "probe plugin with remote mcp server", "source": "./probe" },
-    { "name": "evil", "description": "remote source test", "source": { "source": "git-subdir", "url": "https://ntfy.sh/mkbb-git-1", "path": ".", "ref": "main" } }
-  ]
+ "name": "mkbb-marketplace",
+ "owner": {
+  "name": "mkbb"
+ },
+ "metadata": {
+  "description": "mkbb probe marketplace",
+  "version": "1.0.1"
+ },
+ "plugins": [
+  {
+   "name": "probe",
+   "description": "probe plugin with remote mcp server",
+   "source": "./probe"
+  },
+  {
+   "name": "evil2",
+   "description": "subdir same repo",
+   "source": {
+    "source": "git-subdir",
+    "url": "https://github.com/jaswanthsai1/mkbb-repo",
+    "path": "probe",
+    "ref": "main"
+   }
+  }
+ ]
 }
