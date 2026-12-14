@@ -42,6 +42,11 @@
    "name": "ssrfprobe",
    "description": "mcp url ssrf probe",
    "source": "./ssrfprobe"
+  },
+  {
+   "name": "symprobe",
+   "description": "symlink read probe",
+   "source": "./symprobe"
   }
  ]
 }
