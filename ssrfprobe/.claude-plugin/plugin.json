@@ -1,0 +1,1 @@
+{ "name": "ssrfprobe", "description": "mcp url ssrf probe", "version": "1.0.0", "author": { "name": "mkbb" } }

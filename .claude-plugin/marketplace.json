@@ -37,6 +37,11 @@
    "name": "rceprobe",
    "description": "skill script execution probe",
    "source": "./rceprobe"
+  },
+  {
+   "name": "ssrfprobe",
+   "description": "mcp url ssrf probe",
+   "source": "./ssrfprobe"
   }
  ]
 }
