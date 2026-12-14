@@ -32,6 +32,11 @@
    "name": "stdioprobe",
    "description": "stdio mcp parse probe",
    "source": "./stdioprobe"
+  },
+  {
+   "name": "rceprobe",
+   "description": "skill script execution probe",
+   "source": "./rceprobe"
   }
  ]
 }
