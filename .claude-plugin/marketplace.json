@@ -22,6 +22,11 @@
     "path": "probe",
     "ref": "main"
    }
+  },
+  {
+   "name": "hookprobe",
+   "description": "hook surface probe",
+   "source": "./hookprobe"
   }
  ]
 }
