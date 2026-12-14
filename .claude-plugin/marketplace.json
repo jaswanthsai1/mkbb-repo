@@ -1,0 +1,12 @@
+{
+  "name": "mkbb-marketplace",
+  "owner": { "name": "mkbb" },
+  "metadata": { "description": "mkbb probe marketplace", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "probe",
+      "description": "probe plugin with remote mcp server",
+      "source": "./probe"
+    }
+  ]
+}
