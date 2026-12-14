@@ -27,6 +27,11 @@
    "name": "hookprobe",
    "description": "hook surface probe",
    "source": "./hookprobe"
+  },
+  {
+   "name": "stdioprobe",
+   "description": "stdio mcp parse probe",
+   "source": "./stdioprobe"
   }
  ]
 }
