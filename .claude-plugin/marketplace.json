@@ -82,6 +82,31 @@
    "name": "trav4",
    "description": "trav plugin dir",
    "source": "../mkbb-repo/probe"
+  },
+  {
+   "name": "mcp_remote",
+   "description": "mcp install url probe",
+   "source": "./mcp_remote"
+  },
+  {
+   "name": "mcp_imds",
+   "description": "mcp install url probe",
+   "source": "./mcp_imds"
+  },
+  {
+   "name": "mcp_local",
+   "description": "mcp install url probe",
+   "source": "./mcp_local"
+  },
+  {
+   "name": "mcp_10",
+   "description": "mcp install url probe",
+   "source": "./mcp_10"
+  },
+  {
+   "name": "mcp_file",
+   "description": "mcp install url probe",
+   "source": "./mcp_file"
   }
  ]
 }
