@@ -107,6 +107,21 @@
    "name": "mcp_file",
    "description": "mcp install url probe",
    "source": "./mcp_file"
+  },
+  {
+   "name": "mcp_redir",
+   "description": "mcp redirect probe",
+   "source": "./mcp_redir"
+  },
+  {
+   "name": "mcp_redir_imds",
+   "description": "mcp redirect probe",
+   "source": "./mcp_redir_imds"
+  },
+  {
+   "name": "mcp_redir_local",
+   "description": "mcp redirect probe",
+   "source": "./mcp_redir_local"
   }
  ]
 }
